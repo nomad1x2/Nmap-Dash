@@ -5,8 +5,9 @@ Web app for visualizing nmap xml scan results, built in Dash
 ## Usage
 
 1. Clone repo and install dependencies:
-
 ```bash
+   git clone https://github.com/nomad1x2/Nmap-Dash.git
+   cd Nmap-Dash
    pip install -r requirements.txt
 ```
 
